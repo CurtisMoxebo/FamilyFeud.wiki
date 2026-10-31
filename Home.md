@@ -1,4 +1,4 @@
-# Family Feud Online — Engineering Wiki
+# Family Feud Online
 
 Welcome to the engineering documentation and system specification for the **Family Feud Online** multiplayer web platform.
 
