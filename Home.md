@@ -16,7 +16,7 @@ This platform faithfully brings the classic TV game show experience to web brows
 
 ### [2. Architecture & System Design](2-Architecture-and-System-Design)
 * [2.1 High-Level System Architecture](2-Architecture-and-System-Design#21-high-level-system-architecture)
-* [2.2 Database Design & MySQL Schema](2-Architecture-and-System-Design#22-database-design--mysql-schema)
+* [2.2 Code-First Database Design & Prisma Schema](2-Architecture-and-System-Design#22-code-first-database-design--prisma-schema)
 * [2.3 Real-Time State Machine & Synchronization](2-Architecture-and-System-Design#23-real-time-state-machine--synchronization)
 * [2.4 Google Gemini AI Integration Specification](2-Architecture-and-System-Design#24-google-gemini-ai-integration-specification)
 
@@ -39,6 +39,6 @@ This platform faithfully brings the classic TV game show experience to web brows
 
 - **Frontend**: React 18, TypeScript, Tailwind CSS, Lucide Icons, Socket.io-client, Canvas Confetti.
 - **Backend**: Node.js, Express, TypeScript, Socket.io, `@google/genai` (Google Gemini SDK).
-- **Database**: MySQL 8.0 / MariaDB with connection pooling.
+- **Database & ORM**: MySQL 8.0 with Prisma ORM (Code-First schema and versioned migrations).
 - **AI Engine**: Google Gemini API (`gemini-2.0-flash` or `gemini-1.5-flash`) for survey generation and fuzzy semantic answer validation.
 - **Audio & Speech**: Browser Native Web Speech API (`window.speechSynthesis`) + Web Audio API sound synthesizer.
