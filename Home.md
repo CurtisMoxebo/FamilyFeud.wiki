@@ -12,7 +12,7 @@ This platform faithfully brings the classic TV game show experience to web brows
 * [1.1 Project Vision & Scope](1.-Product-&-Requirements#1.1-Project-Vision-&-Scope)
 * [1.2 User Personas & User Journeys](1-Product-and-Requirements#12-user-personas--user-journeys)
 * [1.3 Game Rules: Fast Money Mode](1-Product-and-Requirements#13-game-rules-fast-money-mode)
-* [1.4 Game Rules: Main Game Mode](1.-Product-&-Requirements#1.4-game-rules-main-game-mode)
+* [1.4 Game Rules: Main Game Mode](1.-Product-&-Requirements#14-game-rules-main-game-mode)
 
 ### [2. Architecture & System Design](2-Architecture-and-System-Design)
 * [2.1 High-Level System Architecture](2-Architecture-and-System-Design#21-high-level-system-architecture)
