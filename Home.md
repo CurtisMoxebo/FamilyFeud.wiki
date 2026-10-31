@@ -20,18 +20,18 @@ This platform faithfully brings the classic TV game show experience to web brows
 * [2.3 Real-Time State Machine & Synchronization](2.-Architecture-&-System-Design#23-real-time-state-machine--synchronization)
 * [2.4 Google Gemini AI Integration Specification](2.-Architecture-&-System-Design#24-google-gemini-ai-integration-specification)
 
-### [3. UI/UX Specifications & Wireframes](3-UI-UX-Specifications-and-Wireframes)
-* [3.1 Host Display Wireframes & Flow](3-UI-UX-Specifications-and-Wireframes#31-host-display-wireframes--flow)
-* [3.2 Player Display Wireframes & Flow](3-UI-UX-Specifications-and-Wireframes#32-player-display-wireframes--flow)
-* [3.3 Audio Effects & TTS Engine Specification](3-UI-UX-Specifications-and-Wireframes#33-audio-effects--tts-engine-specification)
+### [3. UI/UX Specifications & Wireframes](3.-UI-UX-Specifications-&-Wireframes)
+* [3.1 Host Display Wireframes & Flow](3.-UI-UX-Specifications-&-Wireframes#31-host-display-wireframes--flow)
+* [3.2 Player Display Wireframes & Flow](3.-UI-UX-Specifications-&-Wireframes#32-player-display-wireframes--flow)
+* [3.3 Audio Effects & TTS Engine Specification](3.-UI-UX-Specifications-&-Wireframes#33-audio-effects--tts-engine-specification)
 
-### [4. Interface Protocols & Specifications](4-Interface-Protocols-and-Specifications)
-* [4.1 REST API Endpoints Specification](4-Interface-Protocols-and-Specifications#41-rest-api-endpoints-specification)
-* [4.2 WebSocket Events Catalog & Payloads](4-Interface-Protocols-and-Specifications#42-websocket-events-catalog--payloads)
+### [4. Interface Protocols & Specifications](4.-Interface-Protocols-&-Specifications)
+* [4.1 REST API Endpoints Specification](4.-Interface-Protocols-&-Specifications#41-rest-api-endpoints-specification)
+* [4.2 WebSocket Events Catalog & Payloads](4.-Interface-Protocols-&-Specifications#42-websocket-events-catalog--payloads)
 
-### [5. Development & Deployment Guide](5-Development-and-Deployment-Guide)
-* [5.1 Local Development Setup](5-Development-and-Deployment-Guide#51-local-development-setup)
-* [5.2 Environment Variables & Deployment](5-Development-and-Deployment-Guide#52-environment-variables--deployment)
+### [5. Development & Deployment Guide](5.-Development-&-Deployment-Guide)
+* [5.1 Local Development Setup](5.-Development-&-Deployment-Guide#51-local-development-setup)
+* [5.2 Environment Variables & Deployment](5.-Development-&-Deployment-Guide#52-environment-variables--deployment)
 
 ---
 
