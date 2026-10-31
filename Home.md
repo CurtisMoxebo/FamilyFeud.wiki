@@ -14,11 +14,11 @@ This platform faithfully brings the classic TV game show experience to web brows
 * [1.3 Game Rules: Fast Money Mode](1.-Product-&-Requirements#13-game-rules-fast-money-mode)
 * [1.4 Game Rules: Main Game Mode](1.-Product-&-Requirements#14-game-rules-main-game-mode)
 
-### [2. Architecture & System Design](2.-Architecture-and-System-Design)
+### [2. Architecture & System Design](2.-Architecture-&-System-Design)
 * [2.1 High-Level System Architecture](2.-Architecture-&-System-Design#21-high-level-system-architecture)
-* [2.2 Code-First Database Design & Prisma Schema](2.-Architecture-and-System-Design#22-code-first-database-design--prisma-schema)
-* [2.3 Real-Time State Machine & Synchronization](2.-Architecture-and-System-Design#23-real-time-state-machine--synchronization)
-* [2.4 Google Gemini AI Integration Specification](2.-Architecture-and-System-Design#24-google-gemini-ai-integration-specification)
+* [2.2 Code-First Database Design & Prisma Schema](2.-Architecture-&-System-Design#22-code-first-database-design--prisma-schema)
+* [2.3 Real-Time State Machine & Synchronization](2.-Architecture-&-System-Design#23-real-time-state-machine--synchronization)
+* [2.4 Google Gemini AI Integration Specification](2.-Architecture-&-System-Design#24-google-gemini-ai-integration-specification)
 
 ### [3. UI/UX Specifications & Wireframes](3-UI-UX-Specifications-and-Wireframes)
 * [3.1 Host Display Wireframes & Flow](3-UI-UX-Specifications-and-Wireframes#31-host-display-wireframes--flow)
